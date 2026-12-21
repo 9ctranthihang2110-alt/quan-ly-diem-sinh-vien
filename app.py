@@ -230,4 +230,4 @@ plt.close(fig)
 st.divider()
 
 st.caption('Người thực hiện: Trần Thị Hằng')
-st.caption('MSSV: [ĐIỀN MÃ SỐ SINH VIÊN]')
+st.caption('MSSV: 051308012720')
